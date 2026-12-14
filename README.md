@@ -5,6 +5,8 @@ PWA estática para o celular do professor: abre o pacote do quiz exportado pelo 
 o cartão para A/B/C/D) e exporta o arquivo de resultados para importar no desktop.
 Sem servidor, sem conta: tudo fica no `localStorage` do navegador e trafega por arquivo.
 
+Publicado em **https://walterfr.com.br/notaboa-quiz/** (repositório público `walterfr/notaboa-quiz`, GitHub Pages).
+
 ## Hospedagem
 
 Qualquer host estático **HTTPS** serve (GitHub Pages, Netlify, Cloudflare Pages...):
